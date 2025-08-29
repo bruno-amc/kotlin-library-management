@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/returnScroll"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp"
+    android:background="#FAFAFA">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/returnTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Book Return"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="24dp" />
+
+        <EditText
+            android:id="@+id/etFullNameReturn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Full Name" />
+
+        <EditText
+            android:id="@+id/etRegistrationReturn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Registration" />
+
+        <EditText
+            android:id="@+id/etBookCodeReturn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Book Code (e.g. 5510)"
+            android:inputType="number" />
+
+        <EditText
+            android:id="@+id/etNotes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Notes (e.g. damaged cover, missing pages)"
+            android:inputType="textMultiLine"
+            android:minLines="3"
+            android:gravity="top" />
+
+        <CheckBox
+            android:id="@+id/cbResponsibilityReturn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="I accept the responsibility agreement" />
+
+        <Button
+            android:id="@+id/btnSubmitReturn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Submit"
+            android:enabled="false"
+            android:layout_marginTop="16dp" />
+
+    </LinearLayout>
+</ScrollView>
